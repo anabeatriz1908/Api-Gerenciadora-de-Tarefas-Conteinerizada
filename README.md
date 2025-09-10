@@ -24,8 +24,8 @@ Para rodar a aplicação, certifique-se de que você tem as seguintes dependênc
 ### Localmente
 1.  Clone o repositório:
     ```bash
-    git clone [LINK_DO_SEU_REPOSITORIO]
-    cd nome-do-seu-repositorio
+    git clone https://github.com/anabeatriz1908/Api-Gerenciadora-de-Tarefas-Conteinerizada
+    cd Api-Gerenciadora-de-Tarefas-Conteinerizada
     ```
 2.  Instale as dependências:
     ```bash
@@ -46,14 +46,12 @@ Para rodar a aplicação, certifique-se de que você tem as seguintes dependênc
     ```bash
     docker run -d -p 5002:5002 tasks-api
     ```
-    A API estará disponível em: [http://127.0.0.1:5002](http://127.0.0.1:5002)
 
 ---
 
-## 📖 Documentação
-A documentação interativa da API está disponível via **Swagger** no seguinte endpoint:
-[http://127.0.0.1:5002/apidocs/](http://127.0.0.1:5002/apidocs/)
+## 👩‍💻 Autores
 
----
-
-## 📂 Estrutura do Projeto
+Ana Beatriz Silva Santos
+Luiz Otávio Santos Silva
+Murillo Rodrigues Santos Pereira
+Uatila dos Santos Silva
