@@ -19,14 +19,14 @@ Antes de rodar o projeto, você precisa ter instalado em sua máquina:
 Clone o repositório e instale as dependências necessárias:
 
 ```bash
-pip install -r requirements.txt```
+pip install -r requirements.txt
 
 Depois, execute o servidor:
 ```bash
-python app.py```
+python app.py
 
 A API estará disponível em:
-```http://127.0.0.1:5002```
+http://127.0.0.1:5002
 
 # 🐳 Rodando a API com Docker 
 1. Construir a imagem
@@ -55,5 +55,9 @@ Copiar código
 ├── static/               # Arquivos estáticos (CSS, JS, etc.)
 ├── templates/            # Templates HTML (se aplicável)
 └── ...
-👩‍💻 Autora
-Desenvolvido por Ana Beatriz Silva Santos ✨
+
+👩‍💻 Autores
+Ana Beatriz Silva Santos
+Luiz Otávio Santos Silva
+Murillo Rodrigues Santos Pereira
+Uatila dos Santos Silva
