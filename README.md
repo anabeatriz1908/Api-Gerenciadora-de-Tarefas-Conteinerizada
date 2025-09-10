@@ -52,6 +52,9 @@ Para rodar a aplicação, certifique-se de que você tem as seguintes dependênc
 ## 👩‍💻 Autores
 
 Ana Beatriz Silva Santos
+
 Luiz Otávio Santos Silva
+
 Murillo Rodrigues Santos Pereira
+
 Uatila dos Santos Silva
