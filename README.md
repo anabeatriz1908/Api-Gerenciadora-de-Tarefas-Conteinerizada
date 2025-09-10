@@ -1,63 +1,59 @@
-# 📌 Tasks API
+<h1 align="center">API Gerenciador de Tarefas</h1>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Version">
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+</p>
 
-Este projeto é uma API desenvolvida em **Python (Flask)** para gerenciamento de tarefas.  
-Ela pode ser executada diretamente no ambiente local ou dentro de um container Docker.  
+---
+
+## 🚀 Sobre o Projeto
+Este projeto é uma **API de gerenciamento de tarefas** desenvolvida em **Python** usando o framework **Flask**. A aplicação pode ser executada tanto localmente quanto dentro de um container Docker, facilitando o desenvolvimento e a implantação.
 
 ---
 
 ## ⚙️ Pré-requisitos
-
-Antes de rodar o projeto, você precisa ter instalado em sua máquina:
-
-- [Python 3.11+](https://www.python.org/downloads/)
-- [Docker](https://www.docker.com/)
+Para rodar a aplicação, certifique-se de que você tem as seguintes dependências instaladas em sua máquina:
+* **Python 3.11+**
+* **Docker**
 
 ---
 
-## ▶️ Rodando a API Localmente
+## ▶️ Rodando a API
 
-Clone o repositório e instale as dependências necessárias:
+### Localmente
+1.  Clone o repositório:
+    ```bash
+    git clone [LINK_DO_SEU_REPOSITORIO]
+    cd nome-do-seu-repositorio
+    ```
+2.  Instale as dependências:
+    ```bash
+    pip install -r requirements.txt
+    ```
+3.  Execute o servidor:
+    ```bash
+    python app.py
+    ```
+    A API estará disponível em: [http://127.0.0.1:5002](http://127.0.0.1:5002)
 
-```bash
-pip install -r requirements.txt
+### Com Docker
+1.  Construa a imagem:
+    ```bash
+    docker build -t tasks-api .
+    ```
+2.  Execute o container:
+    ```bash
+    docker run -d -p 5002:5002 tasks-api
+    ```
+    A API estará disponível em: [http://127.0.0.1:5002](http://127.0.0.1:5002)
 
-Depois, execute o servidor:
-```bash
-python app.py
+---
 
-A API estará disponível em:
-http://127.0.0.1:5002
+## 📖 Documentação
+A documentação interativa da API está disponível via **Swagger** no seguinte endpoint:
+[http://127.0.0.1:5002/apidocs/](http://127.0.0.1:5002/apidocs/)
 
-# 🐳 Rodando a API com Docker 
-1. Construir a imagem
-bash
-Copiar código
-docker build -t tasks-api .
-2. Executar o container
-bash
-Copiar código
-docker run -d -p 5002:5002 tasks-api
-A API estará disponível em:
-👉 http://127.0.0.1:5002
+---
 
-📖 Documentação
-A documentação da API está disponível via Swagger no endpoint:
-
-👉 http://127.0.0.1:5002/apidocs/
-
-📂 Estrutura do Projeto
-csharp
-Copiar código
-.
-├── app.py                # Arquivo principal da aplicação
-├── requirements.txt      # Dependências do projeto
-├── Dockerfile            # Configuração do container Docker
-├── static/               # Arquivos estáticos (CSS, JS, etc.)
-├── templates/            # Templates HTML (se aplicável)
-└── ...
-
-👩‍💻 Autores
-Ana Beatriz Silva Santos
-Luiz Otávio Santos Silva
-Murillo Rodrigues Santos Pereira
-Uatila dos Santos Silva
+## 📂 Estrutura do Projeto
